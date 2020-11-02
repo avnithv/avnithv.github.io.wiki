@@ -14,7 +14,7 @@ There are two types of programming languages: **compiled** and **interpreted**. 
 
 # How to use IDE - Repl
 
-You can use an IDE such as [Repl](repl.it) to write code. To use Repl, you first need a google account or a GitHub account. If you have a GitHub account, you can easily upload your code to GitHub and share it with others. Even if you don’t have an account, you can still write and test your code easily there. 
+You can use an IDE such as repl.it to write code. To use Repl, you first need a google account or a GitHub account. If you have a GitHub account, you can easily upload your code to GitHub and share it with others. Even if you don’t have an account, you can still write and test your code easily there. 
 
 ## How to run a program in Repl
 
