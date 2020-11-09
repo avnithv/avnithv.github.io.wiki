@@ -9,10 +9,6 @@ There are two types of programming languages: **compiled** and **interpreted**. 
 ## Some programming languages:
 **Java** is a popular programming language. It is a compiled language, so it is very fast. It is relatively easy to learn and has many useful features, functions, and applications.
 
-### [Next Lesson](https://github.com/avnithv/avnithv.github.io/wiki/Basic-Datatypes-and-Operations)
-
-### [Back to Homepage](https://github.com/avnithv/avnithv.github.io/wiki)
-
 **C++** is one of the most used programming language. It is also one of the fastest because it is compiled. However, it can be complicated and difficult to learn. It also has a lot of features that give it a lot of applications.
 
 **Python** is another popular programming language. It is one of the easiest to learn, read, and use. It is an interpreted language, which makes it faster to change and check your program, but is not very fast. There are different versions of Python, but the current one used is Python3.
@@ -37,3 +33,7 @@ run = 'python3 main.py'
 * To add more programs, click the add file button and name the program, making sure that it ends with a .py
 * To run a program, go to the .replit file and add the program name instead of main.py
 * Then, click on the program in the list on the top left and click run at the top of the screen
+
+### [Next Lesson](https://github.com/avnithv/avnithv.github.io/wiki/Basic-Datatypes-and-Operations)
+
+### [Back to Homepage](https://github.com/avnithv/avnithv.github.io/wiki)
