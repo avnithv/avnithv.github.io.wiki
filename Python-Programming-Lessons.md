@@ -1,5 +1,5 @@
 ## Welcome to Python Programming Lessons!
-On this website, you can learn the basics of Python. I will be updating this website over time. Below are the list of lessons and other resources you can use. 
+In this wiki, you can learn the basics of Python. I will be updating this wiki over time. Below is the list of lessons and other resources you can use. You can also view these lessons as a website at [https://avnithv.github.io/](https://avnithv.github.io/).
 
 ### Links To Lessons
 
